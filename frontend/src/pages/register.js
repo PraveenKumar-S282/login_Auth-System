@@ -10,7 +10,7 @@ function Register() {
     e.preventDefault();
 
     try {
-      await axios.post("http://localhost:5000/register", {
+      await axios.post("https://login-auth-system-k573.onrender.com/register", {
         name,
         email,
         password,
